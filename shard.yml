@@ -1,0 +1,10 @@
+name: ara5082
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Ink Techniques Chronicler — ink techniques chronicler with timeline, milestones, notes and retrospective (ARA 5082, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5082:
+    main: src/main.cr
